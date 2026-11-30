@@ -1,3 +1,5 @@
+/* v 0.1 */
+/* Пример общего стилевого файла base, utils, medias */
 /* #region base */
 :root {
     --content-width: 1240px;
@@ -8,12 +10,7 @@
     --base-fs: 16px;
     --gap: 20px;
 }
-@font-face {
-  font-family: "Inter";
-  src: url("../fonts/Inter-Light.woff2") format("woff2");
-  font-weight: 300;
-  font-style: normal;
-}
+
 @font-face {
   font-family: "Inter";
   src: url("../fonts/Inter-Regular.woff2") format("woff2");
@@ -144,26 +141,6 @@ section {
 
 /* #endregion */
 
-/* #region libs */
-.splide__pagination {
-  margin-top: 20px;
-  display: flex;
-  gap: 10px;
-  position: relative;
-  z-index: 101;
-}
-.splide__pagination__page {
-  background-color: var(--color-primary);
-  opacity: 40%;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-}
-.splide__pagination__page.is-active {
-  opacity: 100%;
-}
-
-/* #endregion */
 
 /* #region medias */
 
@@ -242,3 +219,25 @@ section {
     --padding: 12px;
   }
 }
+
+/* Пример lib.css файла */
+/* #region libs */
+.splide__pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  position: relative;
+  z-index: 101;
+}
+.splide__pagination__page {
+  background-color: var(--color-primary);
+  opacity: 40%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.splide__pagination__page.is-active {
+  opacity: 100%;
+}
+
+/* #endregion */
